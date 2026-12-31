@@ -31,21 +31,28 @@
 <article><small><mark>01.3</mark>　EDITOR UTILITY</small><h3>改完数据，怎么知道能用？</h3><p>把最低人数改成 2，分别验证救出一人和两人时的撤离提示。编辑器检查器还能找出漏填的角色类型，以及可能被地形阻挡的出生点。</p><button class="go" data-ch="4">查看配置检查器</button></article></div>
 <details><summary>项目基础、个人贡献与 AI 协作</summary><p>我在教程工程的基础上设计了限时救援与撤离规则，负责关卡布置、蓝图和界面搭建、配置与检查标准、试玩调优和验收。</p><p>场景资源、角色和交互框架来自 tt脑思 的 B 站课程<a href="https://www.bilibili.com/cheese/play/ss858363184" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;text-underline-offset:3px">《UE5虚幻 俯视角联机生存建造教程P1 tt脑思》</a>。</p><p>AI 协助编写 C++、实现部分蓝图和界面、制作终端模型、整理文档与视频后期，解说使用 AI 合成语音。</p></details></section>
 <section id="water">
-<div class="bar"><h2>02　水精灵模拟器</h2><small>WATER SPIRIT　/　CHARACTER DESIGN</small></div>
+<div class="bar"><h2>02　水精灵模拟器</h2><small>WATER SPIRIT　/　MOVEMENT PROTOTYPE</small></div>
+<div class="project">
+<div><small><mark>开发中</mark>　UE 5.7 · 可操作原型</small>
+<h3>从台阶跳到另一条路</h3>
+<p>我用台阶、缓坡和窄桥测试两种移动形态。试玩时，我发现可以从左侧高台直接跳到中间的斜坡，便保留了这条捷径。</p>
+<p>地面移动时，水体会向后拖长。跳起来后，我让拖尾逐渐收回，让起跳、腾空和落地的轮廓更清楚。</p>
+<p class="note">实机录屏 · 00:41 · 原速无声　<a href="water-spirit.mp4" style="text-decoration:underline" target="_blank" rel="noopener">单独播放 ↗</a></p></div>
+<video controls playsinline preload="none" poster="water-spirit.jpg" width="1920" height="1080" style="height:auto" aria-label="水精灵移动、跳跃、切换形态与冲刺实机演示" src="water-spirit.mp4"></video></div>
 <div class="project">
 <div><small><mark>开发中</mark>　BLENDER · 角色原型</small>
 <h3>水滴拉长，叶冠怎么变？</h3>
-<p>我设计了意识转移机制。玩家可把意识转移到另一团水中，叶冠也随之转移。为了让玩家从背后认出本体，我希望水体变形时，叶冠仍能保持轮廓。</p>
+<p>我计划让玩家把意识转移到另一团水中，叶冠也随之转移。为了让玩家从背后认出本体，我希望水体变形时，叶冠仍能保持轮廓。</p>
 <p>检查跳跃姿态时，我发现下落时最上方的叶片被拉到原长的 2.27 倍。我将叶长目标定在原长的 <span style="white-space:nowrap">90%～110%</span>，让叶根随水面移动，叶尖可以翘起。</p>
-<p class="note">调整后，下落姿态的四片叶子都在目标范围内。下一步将在 UE 中测试移动和碰撞。</p></div>
+<p class="note">调整后，下落姿态的四片叶子都在目标范围内。模型已接入 UE，可在上方实机演示中观察跳跃时的叶冠。</p></div>
 <figure class="compare">
 <a href="water-fall-v03.png" target="_blank" rel="noopener"><img loading="lazy" width="680" style="height:auto" src="water-fall-v03.png" alt="调整前，最上方的叶片被水滴顶部拉成长尖刺"><span>调整前 · V03 <b>227%</b></span></a>
 <a href="water-fall-v04.png" target="_blank" rel="noopener"><img loading="lazy" width="680" style="height:auto" src="water-fall-v04.png" alt="调整后，叶片保持短而弯曲的轮廓"><span>调整后 · V04 <b>99%</b></span></a>
 <figcaption>Blender 同机位渲染 · 数值为下落时顶叶长度相对静止时的比例。点击图片查看原图。</figcaption>
 </figure></div>
 <details><summary>玩法设想、个人贡献与 AI 协作</summary>
-<p>我设计了两种移动形态。半球形走窄桥更稳，球形速度更快，下坡时可能失控。计划让剧烈碰撞触发反弹和分裂，玩家可以回收散落的水体，也可以只带着剩下的 125 毫升水继续前进。</p>
-<p>我负责玩法规则、参考素材筛选、造型取舍和形变验收标准。水精灵的造型灵感来自某游戏角色，属于非官方同人创作。AI 协助生成概念图、编写 Blender 建模与测量脚本。图中展示的是静态形变测试，尚未进行 UE 实机验证。</p></details>
+<p>我设计了两种移动形态。半球形适合精细走位，球形速度更快，可以冲刺。后续计划加入下坡失控，让剧烈碰撞触发反弹和分裂，玩家可以回收散落的水体，也可以只带着剩下的 125 毫升水继续前进。</p>
+<p>我负责玩法与操作设计、造型取舍、形变验收、试玩调优和实机录制。水精灵的造型灵感来自某游戏角色，属于非官方同人创作。AI 协助生成概念图，编写 Blender 建模与测量脚本，实现 UE 角色控制与形变，搭建测试场并剪辑视频。</p></details>
 </section>
 <section id="prism"><div class="bar"><h2>03　反射与折射</h2><small>COMBAT PROTOTYPE</small></div><div class="project"><div><small><mark>原型归档</mark>　UE 5.7</small><h3>Prism Guard</h3><p>玩家不能移动，也没有普通攻击。进入子弹时间后，用鼠标选定一个角度，同时偏转多发来弹。</p><p>我提出统一转角和战前部署规则，AI 协助实现程序与测试。试玩时，来弹越密集，折射的收益越明显。但加入镜子后，弹道更难判断，使用收益也低于直接反射。多轮试玩后，我决定保留战斗原型，暂停关卡扩展。</p><a class="go" href="prism.png" target="_blank" rel="noopener">查看实机原图</a></div><img src="prism.png" alt="三维战斗棋盘上的两条折射轨迹"></div></section></main>
 <footer><small>陈俊儒　/　ADELECHEN-ART</small><a href="#top">返回顶部 ↑</a></footer>
