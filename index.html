@@ -4,8 +4,21 @@
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;color:#111;background:#fcfbf9;font:16px/1.7 "Microsoft YaHei",sans-serif;--y:#fff500}a{color:inherit;text-decoration:none}button{font:inherit;border:0;cursor:pointer;color:inherit;padding:0;background:none;text-align:left}button:hover,a:hover{opacity:.8}button:focus-visible,a:focus-visible{outline:3px solid #00b39a}main,nav,footer{width:min(90%,1420px);margin:auto}nav,footer,.bar,.links{display:flex;align-items:center;justify-content:space-between;gap:20px}nav,footer{padding:20px 0;border-bottom:2px solid}nav b:before{content:"";display:inline-block;width:26px;height:20px;vertical-align:middle;margin:0 12px 3px 4px;background:repeating-linear-gradient(90deg,#111 0 6px,transparent 6px 9px);transform:skew(-25deg)}.links{font-size:14px;font-weight:bold;gap:clamp(12px,3vw,48px)}small,.code{font:700 13px/1.5 Consolas,monospace;letter-spacing:.08em}.intro,.project{display:grid;grid-template-columns:36fr 64fr;gap:4%;align-items:center;margin:54px 0}.intro{position:relative;isolation:isolate}#terrain{width:55%;height:120%;position:absolute;left:-7%;top:-10%;z-index:-1;opacity:.09;mask-image:linear-gradient(90deg,transparent,#000 75%)}h1,h2,h3,p{margin:0}h1{font-size:clamp(52px,6vw,98px);letter-spacing:.03em;line-height:1.3;margin:20px 0 0}mark{background:var(--y);padding:3px 8px;font-weight:900}h1+strong{font:900 clamp(17px,1.8vw,30px)/1.2 Arial;letter-spacing:-.04em}p{margin:18px 0;color:#494949;max-width:38em}img,video{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}.cover{display:block;position:relative;background:#111;color:white;overflow:hidden;width:100%}.cover img{transition:.4s}.cover:hover{opacity:1}.cover:hover img{transform:scale(1.035)}.cover:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 45%,#000d)}.caption,.tag{position:absolute;z-index:1}.caption{bottom:6%;left:5%;right:5%;display:flex;justify-content:space-between;align-items:end}.caption b{display:block;font-size:clamp(24px,3vw,52px);line-height:1.3}.tag{top:6%;left:5%;background:#111;padding:4px 9px}.play{padding:12px 18px;color:black;background:var(--y);font-weight:bold}.bar{border-top:2px solid #111;padding:18px 0}.bar:after{content:'';background:repeating-linear-gradient(-55deg,#151515 0 3px,transparent 3px 7px);width:90px;height:14px}.bar small{margin-right:auto}.bar h2{font-size:clamp(23px,2vw,34px)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3%;margin:14px 0 42px}.grid article{border-left:1px solid #aaa;padding:2px 0 0 20px}.grid h3{font-size:22px;margin-top:12px}.go{background:#111;color:#fff;padding:10px 18px;display:inline-block;font-weight:700;font-size:14px}.go:after{content:' ↗';color:var(--y);margin-left:16px}details{border-top:1px solid #aaa;padding:14px 0;margin-bottom:48px}summary{cursor:pointer;font-weight:700}details p{max-width:76em}.project{margin-top:10px}.project h3{font:bold 40px Arial;margin-top:15px}footer{border-top:2px solid;border-bottom:0}.small{font-size:14px}dialog{width:min(96%,1450px);background:#111;color:white;border:none;padding:20px}dialog::backdrop{background:#000c}body:has(dialog[open]){overflow:hidden}.screen{display:grid;grid-template-columns:1fr 240px;gap:18px;align-items:center}.screen video{max-height:72vh;object-fit:contain;background:#000}#list button{display:block;padding:10px;width:100%;font-size:15px;border-bottom:1px solid #555}#list button.active{background:var(--y);color:black;font-weight:bold}#close{padding:6px 12px;background:white;color:black}dialog .links{margin-bottom:14px}#hint{color:#fff500}dialog a{text-decoration:underline}
 @media(max-width:900px){.intro,.project,.grid,.screen{grid-template-columns:minmax(0,1fr);gap:22px}.intro,.project{margin:28px 0}.intro p{margin:12px 0}.links{font-size:13px}.code{font-size:11px}.play{padding:7px 10px;font-size:13px}.bar small,nav b span,.bar:after{display:none}.grid article{padding-left:12px}.grid p{margin:10px 0}.bar{padding-bottom:0}#terrain{width:100%;height:52%;top:0}dialog{padding:10px}#list{display:flex;overflow:auto}#list button{white-space:nowrap;width:auto}footer{font-size:13px}nav{gap:6px}.caption small,.tag{font-size:10px}}
+#water .project{margin-bottom:26px}
+#water .note{font-size:14px;color:#535353}
+#water .project h3{font:900 clamp(24px,2.2vw,36px)/1.32 "Microsoft YaHei",sans-serif}
+.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0}
+.compare a{background:#161616;color:#fff;display:block}
+.compare img{aspect-ratio:1;object-fit:contain}
+.compare span{display:flex;align-items:center;justify-content:space-between;padding:9px 12px;gap:4px;font-weight:bold;font-size:14px}
+.compare b{font:700 clamp(17px,1.7vw,26px) Consolas,monospace;color:#fff}
+.compare a:last-of-type b{color:var(--y)}
+.compare figcaption{font-size:13px;color:#525252;grid-column:1/-1}
+#water details{margin-bottom:40px}
+@media(max-width:900px){#water .bar{padding-bottom:0}.project h3{font-size:32px}#water p{margin:12px 0}.compare{gap:6px}.compare span{flex-wrap:wrap;padding:7px 8px;font-size:12px}.compare figcaption{font-size:12px}nav .links{gap:12px}nav{flex-wrap:wrap}}
+@media(max-width:365px){nav b{display:none}nav .links{width:100%;font-size:12px;gap:5px}}
 </style>
-<nav id="top"><b><span>CHEN JUNRU</span></b><div class="links"><a href="#camp">营地救援</a><a href="#prism">Prism Guard</a><a href="https://github.com/AdeleChen-Art">GitHub ↗</a></div></nav>
+<nav id="top"><b><span>CHEN JUNRU</span></b><div class="links"><a href="#camp">营地救援</a><a href="#water">水精灵</a><a href="#prism">Prism Guard</a><a href="https://github.com/AdeleChen-Art">GitHub ↗</a></div></nav>
 <main>
 <section class="intro"><svg id="terrain" viewBox="0 0 600 480" preserveAspectRatio="none" aria-hidden="true"></svg>
 <div><small><mark>PORTFOLIO</mark>　/　技术策划</small><h1>陈俊儒</h1><strong>TECHNICAL DESIGNER</strong>
@@ -16,8 +29,25 @@
 <div class="grid"><article><small><mark>01.1</mark>　PLAYTEST</small><h3>救一个就走，还是继续找？</h3><p>救出第一人即可撤离。试玩时，绕开障碍和转动镜头挤占了搜索时间。我把时限从 40 秒调到 70 秒，让玩家有余地决定是否深入营地。</p><button class="go" data-ch="1">对比两条路线</button></article>
 <article><small><mark>01.2</mark>　LEVEL DESIGN</small><h3>只指方向，留出搜索空间</h3><p>两名幸存者相距较近，第三人藏在更远处。箭头在距营地中心 25 米时隐藏，救够人数后改为指向撤离点，在最后 5 米交给玩家判断入口。</p><button class="go" data-ch="3">查看关卡布置</button></article>
 <article><small><mark>01.3</mark>　EDITOR UTILITY</small><h3>改完数据，怎么知道能用？</h3><p>把最低人数改成 2，分别验证救出一人和两人时的撤离提示。编辑器检查器还能找出漏填的角色类型，以及可能被地形阻挡的出生点。</p><button class="go" data-ch="4">查看配置检查器</button></article></div>
-<details><summary>项目基础、个人贡献与 AI 协作</summary><p>我负责救援规则、关卡布置、蓝图和界面搭建、配置与检查标准、试玩调优和验收。场景资源、角色和交互框架来自教程工程。AI 协助编写 C++、实现部分蓝图和界面、制作终端模型、整理文档与视频后期，解说使用 AI 合成语音。</p></details></section>
-<section id="prism"><div class="bar"><h2>02　反射与折射</h2><small>COMBAT PROTOTYPE</small></div><div class="project"><div><small><mark>开发中</mark>　UE 5.7</small><h3>Prism Guard</h3><p>玩家不能移动，也没有普通攻击。按住折射键让战斗减速，旋转一个角度，同时改变多发来弹的方向。</p><p>我提出统一转角、耐受机制和战前部署规则，AI 协助实现首版程序与自动化测试。当前正在验证什么情况下玩家愿意放弃原路反射，主动寻找多目标解法。</p><a class="go" href="prism.png" target="_blank" rel="noopener">查看实机原图</a></div><img src="prism.png" alt="三维战斗棋盘上的两条折射轨迹"></div></section></main>
+<details><summary>项目基础、个人贡献与 AI 协作</summary><p>我在教程工程的基础上设计了限时救援与撤离规则，负责关卡布置、蓝图和界面搭建、配置与检查标准、试玩调优和验收。</p><p>场景资源、角色和交互框架来自 tt脑思 的 B 站课程<a href="https://www.bilibili.com/cheese/play/ss858363184" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;text-underline-offset:3px">《UE5虚幻 俯视角联机生存建造教程P1 tt脑思》</a>。</p><p>AI 协助编写 C++、实现部分蓝图和界面、制作终端模型、整理文档与视频后期，解说使用 AI 合成语音。</p></details></section>
+<section id="water">
+<div class="bar"><h2>02　水精灵模拟器</h2><small>WATER SPIRIT　/　CHARACTER DESIGN</small></div>
+<div class="project">
+<div><small><mark>开发中</mark>　BLENDER · 角色原型</small>
+<h3>水滴拉长，叶冠怎么变？</h3>
+<p>我设计了意识转移机制。玩家可把意识转移到另一团水中，叶冠也随之转移。为了让玩家从背后认出本体，我希望水体变形时，叶冠仍能保持轮廓。</p>
+<p>检查跳跃姿态时，我发现下落时最上方的叶片被拉到原长的 2.27 倍。我将叶长目标定在原长的 <span style="white-space:nowrap">90%～110%</span>，让叶根随水面移动，叶尖可以翘起。</p>
+<p class="note">调整后，下落姿态的四片叶子都在目标范围内。下一步将在 UE 中测试移动和碰撞。</p></div>
+<figure class="compare">
+<a href="water-fall-v03.png" target="_blank" rel="noopener"><img loading="lazy" width="680" style="height:auto" src="water-fall-v03.png" alt="调整前，最上方的叶片被水滴顶部拉成长尖刺"><span>调整前 · V03 <b>227%</b></span></a>
+<a href="water-fall-v04.png" target="_blank" rel="noopener"><img loading="lazy" width="680" style="height:auto" src="water-fall-v04.png" alt="调整后，叶片保持短而弯曲的轮廓"><span>调整后 · V04 <b>99%</b></span></a>
+<figcaption>Blender 同机位渲染 · 数值为下落时顶叶长度相对静止时的比例。点击图片查看原图。</figcaption>
+</figure></div>
+<details><summary>玩法设想、个人贡献与 AI 协作</summary>
+<p>我设计了两种移动形态。半球形走窄桥更稳，球形速度更快，下坡时可能失控。计划让剧烈碰撞触发反弹和分裂，玩家可以回收散落的水体，也可以只带着剩下的 125 毫升水继续前进。</p>
+<p>我负责玩法规则、参考素材筛选、造型取舍和形变验收标准。水精灵的造型灵感来自某游戏角色，属于非官方同人创作。AI 协助生成概念图、编写 Blender 建模与测量脚本。图中展示的是静态形变测试，尚未进行 UE 实机验证。</p></details>
+</section>
+<section id="prism"><div class="bar"><h2>03　反射与折射</h2><small>COMBAT PROTOTYPE</small></div><div class="project"><div><small><mark>原型归档</mark>　UE 5.7</small><h3>Prism Guard</h3><p>玩家不能移动，也没有普通攻击。进入子弹时间后，用鼠标选定一个角度，同时偏转多发来弹。</p><p>我提出统一转角和战前部署规则，AI 协助实现程序与测试。试玩时，来弹越密集，折射的收益越明显。但加入镜子后，弹道更难判断，使用收益也低于直接反射。多轮试玩后，我决定保留战斗原型，暂停关卡扩展。</p><a class="go" href="prism.png" target="_blank" rel="noopener">查看实机原图</a></div><img src="prism.png" alt="三维战斗棋盘上的两条折射轨迹"></div></section></main>
 <footer><small>陈俊儒　/　ADELECHEN-ART</small><a href="#top">返回顶部 ↑</a></footer>
 <dialog id="player" aria-label="营地救援作品演示"><div class="links"><strong id="title"></strong><button id="close">关闭 ×</button></div><div class="screen"><video id="v" controls playsinline poster="rescue.jpg"></video><div id="list"></div></div><span id="hint" class="small"></span>　<a class="small" id="direct" target="_blank" rel="noopener">单独打开本章 ↗</a></dialog>
 <script>
@@ -28,4 +58,3 @@ names.forEach((s,i)=>{let b=document.createElement('button');b.textContent='0'+(
 v.onended=()=>{if(n<6)show(n+1)};$('#close').onclick=()=>d.close();d.onclose=()=>v.pause();document.querySelectorAll('[data-ch]').forEach(e=>e.onclick=()=>show(+e.dataset.ch));
 for(let i=0;i<40;i++)$('#terrain').innerHTML+='<path fill="none" stroke="#111" d="M'+(280+i*9)+' -60 C'+(540+i*7)+' 180 '+(100+i*7)+' 220 '+(240+i*8)+' 330 S'+(80+i*11)+' 460 '+(40+i*9)+' 530"/>';
 </script></html>
-
